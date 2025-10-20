@@ -1,0 +1,264 @@
+{
+  "timestamp": "2025-10-18T14:48:01.363418",
+  "audio_file": "/Users/kennychavez/git/pairrot/data/recordings/recording_20251018_144800.wav",
+  "transcription": {
+    "text": "No. I mean, the idea in the end is that a student. Right? Hello? I don't know. Have to go through, like, several phases. I don't know.",
+    "confidence": 0.7977224,
+    "words": [
+      {
+        "word": "no",
+        "start": 0.16,
+        "end": 0.24,
+        "confidence": 0.70034504,
+        "punctuated_word": "No.",
+        "sentiment": "negative",
+        "sentiment_score": -0.5842803120613098
+      },
+      {
+        "word": "i",
+        "start": 0.24,
+        "end": 0.39999998,
+        "confidence": 0.50007993,
+        "punctuated_word": "I",
+        "sentiment": "negative",
+        "sentiment_score": -0.3855102062225342
+      },
+      {
+        "word": "mean",
+        "start": 0.39999998,
+        "end": 0.44,
+        "confidence": 0.8867241,
+        "punctuated_word": "mean,",
+        "sentiment": "negative",
+        "sentiment_score": -0.3954488933086395
+      },
+      {
+        "word": "the",
+        "start": 0.44,
+        "end": 0.48,
+        "confidence": 0.5189817,
+        "punctuated_word": "the",
+        "sentiment": "negative",
+        "sentiment_score": -0.5722213387489319
+      },
+      {
+        "word": "idea",
+        "start": 0.48,
+        "end": 0.79999995,
+        "confidence": 0.8946104,
+        "punctuated_word": "idea",
+        "sentiment": "negative",
+        "sentiment_score": -0.49213966727256775
+      },
+      {
+        "word": "in",
+        "start": 0.79999995,
+        "end": 0.88,
+        "confidence": 0.80019605,
+        "punctuated_word": "in",
+        "sentiment": "negative",
+        "sentiment_score": -0.4598192572593689
+      },
+      {
+        "word": "the",
+        "start": 0.88,
+        "end": 0.96,
+        "confidence": 0.94699556,
+        "punctuated_word": "the",
+        "sentiment": "negative",
+        "sentiment_score": -0.4276275634765625
+      },
+      {
+        "word": "end",
+        "start": 0.96,
+        "end": 1.12,
+        "confidence": 0.9807778,
+        "punctuated_word": "end",
+        "sentiment": "neutral",
+        "sentiment_score": -0.29642343521118164
+      },
+      {
+        "word": "is",
+        "start": 1.12,
+        "end": 1.1999999,
+        "confidence": 0.8871325,
+        "punctuated_word": "is",
+        "sentiment": "negative",
+        "sentiment_score": -0.412765234708786
+      },
+      {
+        "word": "that",
+        "start": 1.1999999,
+        "end": 1.3599999,
+        "confidence": 0.6789485,
+        "punctuated_word": "that",
+        "sentiment": "neutral",
+        "sentiment_score": -0.267200767993927
+      },
+      {
+        "word": "a",
+        "start": 1.3599999,
+        "end": 1.52,
+        "confidence": 0.29041696,
+        "punctuated_word": "a",
+        "sentiment": "neutral",
+        "sentiment_score": -0.2187804877758026
+      },
+      {
+        "word": "student",
+        "start": 1.52,
+        "end": 2.02,
+        "confidence": 0.22736357,
+        "punctuated_word": "student.",
+        "sentiment": "neutral",
+        "sentiment_score": -0.29173505306243896
+      },
+      {
+        "word": "right",
+        "start": 2.24,
+        "end": 2.3600001,
+        "confidence": 0.6691331,
+        "punctuated_word": "Right?",
+        "sentiment": "neutral",
+        "sentiment_score": -0.1346948742866516
+      },
+      {
+        "word": "hello",
+        "start": 2.3600001,
+        "end": 2.48,
+        "confidence": 0.63804793,
+        "punctuated_word": "Hello?",
+        "sentiment": "neutral",
+        "sentiment_score": -0.20689326524734497
+      },
+      {
+        "word": "i",
+        "start": 2.48,
+        "end": 2.72,
+        "confidence": 0.52974623,
+        "punctuated_word": "I",
+        "sentiment": "negative",
+        "sentiment_score": -0.5872049331665039
+      },
+      {
+        "word": "don't",
+        "start": 2.72,
+        "end": 2.96,
+        "confidence": 0.8264079,
+        "punctuated_word": "don't",
+        "sentiment": "negative",
+        "sentiment_score": -0.5359114408493042
+      },
+      {
+        "word": "know",
+        "start": 2.96,
+        "end": 3.08,
+        "confidence": 0.78320205,
+        "punctuated_word": "know.",
+        "sentiment": "negative",
+        "sentiment_score": -0.532820463180542
+      },
+      {
+        "word": "have",
+        "start": 3.1999998,
+        "end": 3.2399998,
+        "confidence": 0.49561214,
+        "punctuated_word": "Have",
+        "sentiment": "negative",
+        "sentiment_score": -0.5605632066726685
+      },
+      {
+        "word": "to",
+        "start": 3.2399998,
+        "end": 3.28,
+        "confidence": 0.38379827,
+        "punctuated_word": "to",
+        "sentiment": "negative",
+        "sentiment_score": -0.6196416616439819
+      },
+      {
+        "word": "go",
+        "start": 3.28,
+        "end": 3.4399998,
+        "confidence": 0.97773963,
+        "punctuated_word": "go",
+        "sentiment": "negative",
+        "sentiment_score": -0.5718880891799927
+      },
+      {
+        "word": "through",
+        "start": 3.4399998,
+        "end": 3.6,
+        "confidence": 0.86010534,
+        "punctuated_word": "through,",
+        "sentiment": "negative",
+        "sentiment_score": -0.5154138803482056
+      },
+      {
+        "word": "like",
+        "start": 3.6,
+        "end": 3.6799998,
+        "confidence": 0.9945432,
+        "punctuated_word": "like,",
+        "sentiment": "negative",
+        "sentiment_score": -0.5171213150024414
+      },
+      {
+        "word": "several",
+        "start": 3.6799998,
+        "end": 3.84,
+        "confidence": 0.96164995,
+        "punctuated_word": "several",
+        "sentiment": "negative",
+        "sentiment_score": -0.5666682720184326
+      },
+      {
+        "word": "phases",
+        "start": 3.84,
+        "end": 4.08,
+        "confidence": 0.81061864,
+        "punctuated_word": "phases.",
+        "sentiment": "negative",
+        "sentiment_score": -0.4803196787834167
+      },
+      {
+        "word": "i",
+        "start": 4.08,
+        "end": 4.16,
+        "confidence": 0.6326493,
+        "punctuated_word": "I",
+        "sentiment": "negative",
+        "sentiment_score": -0.5743838548660278
+      },
+      {
+        "word": "don't",
+        "start": 4.16,
+        "end": 4.24,
+        "confidence": 0.7977224,
+        "punctuated_word": "don't",
+        "sentiment": "negative",
+        "sentiment_score": -0.5757526159286499
+      },
+      {
+        "word": "know",
+        "start": 4.24,
+        "end": 4.74,
+        "confidence": 0.876686,
+        "punctuated_word": "know.",
+        "sentiment": "neutral",
+        "sentiment_score": -0.3277456760406494
+      }
+    ]
+  },
+  "sentiment": {
+    "label": "negative",
+    "score": -0.448795409429641
+  },
+  "image": {
+    "path": "/Users/kennychavez/git/pairrot/data/image_samples/img.jpg",
+    "analysis": {
+      "description": "The image shows a group of seven people posing in front of a blue backdrop with the words \"AFORE CAPITAL\" repeated across it. The group appears to be at an event or gathering, as they are all wearing name tags. \n\n- There are four people standing in the back row and three in the front, kneeling or sitting. \n- Most of the individuals are smiling.\n- Two people in the front row are wearing dark bucket hats with \"AFORE\" on them.\n- The attire is casual, with some wearing sweaters and jackets.\n- One of the individuals in the back is giving a peace sign gesture.\n- The setting appears to be indoors, likely at a conference or networking event based on the backdrop and name tags. \n\nThe overall atmosphere seems to be friendly and casual.",
+      "model": "gpt-4o"
+    }
+  }
+}

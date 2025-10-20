@@ -6,10 +6,11 @@ __pycache__/
 *.pyd
 .Python
 .env
-*.wav
 .DS_Store
 
-data/recordings/
+data/recordings/*
+!data/recordings/recording_20251018_144800.json
+!data/recordings/recording_20251018_144800.wav
 data/utterances/
 data/debug/
 data/visual_context/
